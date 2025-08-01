@@ -1,0 +1,387 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&gt;&gt;ReStart.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;menuStrip1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.MenuStrip, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>Form1</value>
+  </data>
+  <data name="&gt;&gt;label1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;exitToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="menuStrip1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>443, 25</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Finish.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="Finish.Location" type="System.Drawing.Point, System.Drawing">
+    <value>317, 109</value>
+  </data>
+  <data name="&gt;&gt;exitToolStripMenuItem.Name" xml:space="preserve">
+    <value>exitToolStripMenuItem</value>
+  </data>
+  <data name="Finish.Size" type="System.Drawing.Size, System.Drawing">
+    <value>75, 23</value>
+  </data>
+  <data name="&gt;&gt;Start.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="label1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>234, 47</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="label1.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="optionsToolStripMenuItem.Text" xml:space="preserve">
+    <value>Menu</value>
+  </data>
+  <data name="&gt;&gt;Start.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Finish.Name" xml:space="preserve">
+    <value>Finish</value>
+  </data>
+  <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>0, 17</value>
+  </data>
+  <data name="Start.Size" type="System.Drawing.Size, System.Drawing">
+    <value>75, 23</value>
+  </data>
+  <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;Start.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>7, 17</value>
+  </data>
+  <data name="Finish.Text" xml:space="preserve">
+    <value>Finish</value>
+  </data>
+  <data name="&gt;&gt;Start.Name" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="Start.Text" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="Start.Location" type="System.Drawing.Point, System.Drawing">
+    <value>73, 109</value>
+  </data>
+  <data name="ReStart.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="menuStrip1.Text" xml:space="preserve">
+    <value>menuStrip1</value>
+  </data>
+  <data name="&gt;&gt;menuStrip1.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;notifyIcon1.Name" xml:space="preserve">
+    <value>notifyIcon1</value>
+  </data>
+  <data name="&gt;&gt;menuStrip1.Name" xml:space="preserve">
+    <value>menuStrip1</value>
+  </data>
+  <data name="&gt;&gt;optionsToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ReStart.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="optionsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 21</value>
+  </data>
+  <data name="&gt;&gt;notifyIcon1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.NotifyIcon, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ReStart.Name" xml:space="preserve">
+    <value>ReStart</value>
+  </data>
+  <data name="menuStrip1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="&gt;&gt;menuStrip1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Eye Care</value>
+  </data>
+  <data name="&gt;&gt;Finish.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="Finish.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="ReStart.Text" xml:space="preserve">
+    <value>ReStart</value>
+  </data>
+  <data name="&gt;&gt;timer1.Name" xml:space="preserve">
+    <value>timer1</value>
+  </data>
+  <data name="&gt;&gt;Finish.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="exitToolStripMenuItem.Text" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="&gt;&gt;label1.Name" xml:space="preserve">
+    <value>label1</value>
+  </data>
+  <data name="&gt;&gt;optionsToolStripMenuItem.Name" xml:space="preserve">
+    <value>optionsToolStripMenuItem</value>
+  </data>
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+        AQlIoAUSpIgRJdEgBIvkoAUn/6AF//+gBf8=
+</value>
+  </data>
+  <data name="notifyIcon1.Text" xml:space="preserve">
+    <value>Eye Care (20-20)</value>
+  </data>
+  <data name="ReStart.Size" type="System.Drawing.Size, System.Drawing">
+    <value>75, 23</value>
+  </data>
+  <data name="label1.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="menuStrip1.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;ReStart.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;timer1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Timer, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="Start.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="ReStart.Location" type="System.Drawing.Point, System.Drawing">
+    <value>195, 109</value>
+  </data>
+  <data name="&gt;&gt;label1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="exitToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>96, 22</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>443, 187</value>
+  </data>
+  <metadata name="$this.Language" type="System.Globalization.CultureInfo, System.Private.CoreLib, Culture=neutral, PublicKeyToken=7cec85d7bea7798e">
+    <value>en</value>
+  </metadata>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="timer1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>256, 17</value>
+  </metadata>
+  <metadata name="menuStrip1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <metadata name="notifyIcon1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>138, 17</value>
+  </metadata>
+</root>

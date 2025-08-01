@@ -1,0 +1,21 @@
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\bin\Debug\net9.0-windows\Eye Care.exe
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\bin\Debug\net9.0-windows\Eye Care.deps.json
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\bin\Debug\net9.0-windows\Eye Care.runtimeconfig.json
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\bin\Debug\net9.0-windows\Eye Care.dll
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\bin\Debug\net9.0-windows\Eye Care.pdb
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\obj\Debug\net9.0-windows\Eye_Care.Form1.resources
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\obj\Debug\net9.0-windows\Eye Care.csproj.GenerateResource.cache
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\obj\Debug\net9.0-windows\Eye Care.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\obj\Debug\net9.0-windows\Eye Care.AssemblyInfoInputs.cache
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\obj\Debug\net9.0-windows\Eye Care.AssemblyInfo.cs
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\obj\Debug\net9.0-windows\Eye Care.csproj.CoreCompileInputs.cache
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\obj\Debug\net9.0-windows\Eye Care.sourcelink.json
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\obj\Debug\net9.0-windows\Eye Care.dll
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\obj\Debug\net9.0-windows\refint\Eye Care.dll
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\obj\Debug\net9.0-windows\Eye Care.pdb
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\obj\Debug\net9.0-windows\Eye Care.genruntimeconfig.cache
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\obj\Debug\net9.0-windows\ref\Eye Care.dll
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\bin\Debug\net9.0-windows\en\Eye Care.resources.dll
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\obj\Debug\net9.0-windows\Eye_Care.Form1.en.resources
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\obj\Debug\net9.0-windows\en\Eye Care.resources.dll
+C:\Users\Mohammad\source\repos\Eye Care\Eye Care\obj\Debug\net9.0-windows\Eye_Care.Properties.Resources.resources
